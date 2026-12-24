@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Réglages : accents, écran mobile, titre, style -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leçon 4 : choisir son ordinateur portable - SpaceTech</title>
+<!-- Description (moteurs de recherche) et icône d’onglet -->
+<meta name="description" content="Bien choisir son ordinateur portable.">
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- En-tête gris, reste visible en haut -->
+<header class="entete">
+<a href="index.html" class="logo"><img src="poster_2026-12-23-050136.png" alt="SpaceTech"></a>
+
+<!-- Bouton visible sur téléphone -->
+<button class="burger" type="button" aria-expanded="false">☰ Menu</button>
+<!-- Menu principal ; "actif" = page ouverte -->
+<nav class="menu"><a href="index.html">Accueil</a><a href="apropos.html">À propos</a><a href="apprendre.html">Apprendre</a><a href="services.html">Services</a><a href="realisations.html">Réalisations</a><a href="contact.html">Contact</a></nav>
+</header>
+
+<!-- Contenu propre à cette page -->
+<main>
+
+<!-- Titre principal -->
+<h1>Leçon 4 : choisir son ordinateur portable</h1>
+
+<!-- Image adaptée à la largeur de l’écran -->
+<img src="portable.jpg" class="photo" alt="Ordinateur portable"><p>L’idéal n’est pas le plus cher, mais celui qui correspond à votre usage.</p>
+
+<!-- Tableau récapitulatif -->
+<table><tr><th>Usage</th><th>Repère conseillé</th></tr><tr><td>Bureautique, études</td><td>Core i3 / Ryzen 3, 8 Go de mémoire vive, SSD 256 Go.</td></tr><tr><td>Travail régulier</td><td>Core i5 / Ryzen 5, 16 Go, SSD 512 Go.</td></tr><tr><td>Vidéo, 3D, jeux</td><td>Core i7 / Ryzen 7, 16 Go ou plus, carte graphique dédiée.</td></tr></table>
+
+<!-- Encadré de texte -->
+<section class="carte"><h2>À vérifier</h2><p>La génération du processeur (évitez les très anciens), la compatibilité avec Windows 11 pour un PC Windows, un écran Full HD, la batterie et les ports.</p></section>
+
+<!-- Encadré de texte -->
+<section class="carte"><h2>Achat d’occasion</h2><p>Allumez l’appareil devant le vendeur. Testez le clavier, l’écran, le Wi-Fi et le chargeur, et vérifiez qu’aucun compte ni mot de passe ne le bloque.</p></section>
+
+<!-- Boutons jaunes pour naviguer -->
+<nav class="suite"><a class="btn btn-action" href="informatique.html">Leçon précédente</a><a class="btn btn-action" href="apprendre.html">Toutes les leçons</a><a class="btn btn-action" href="intelligence-artificielle.html">Leçon suivante</a></nav>
+
+<!-- Encadré de texte -->
+<section class="carte philo"><h2>Choisir, c’est se connaître</h2><p>Le bon ordinateur répond à votre vie, pas à la publicité.</p></section>
+<p class="centre"><a class="btn btn-action" href="pdf/SpaceTech_Choisir_son_portable.pdf" target="_blank" rel="noopener">📄 Ouvrir le cours complet (PDF)</a></p>
+<!-- Quiz : data-bonne = numéro de la bonne réponse (0, 1 ou 2) -->
+<form class="quiz carte">
+<h2>Teste tes connaissances</h2>
+<fieldset data-bonne="2"><legend>1. Que faut-il définir en premier ?</legend><label><input type="radio" name="q0" value="0"> La couleur</label><label><input type="radio" name="q0" value="1"> La marque</label><label><input type="radio" name="q0" value="2"> Ses besoins</label><p class="retour"></p></fieldset>
+<fieldset data-bonne="1"><legend>2. Pour la plupart des gens, quelle mémoire vive ?</legend><label><input type="radio" name="q1" value="0"> 2 Go</label><label><input type="radio" name="q1" value="1"> 16 Go</label><label><input type="radio" name="q1" value="2"> 4 Go</label><p class="retour"></p></fieldset>
+<fieldset data-bonne="0"><legend>3. Quel stockage est le plus rapide ?</legend><label><input type="radio" name="q2" value="0"> SSD</label><label><input type="radio" name="q2" value="1"> HDD</label><label><input type="radio" name="q2" value="2"> eMMC</label><p class="retour"></p></fieldset>
+<fieldset data-bonne="2"><legend>4. Pour un nouveau PC Windows, on prend…</legend><label><input type="radio" name="q3" value="0"> Windows 7</label><label><input type="radio" name="q3" value="1"> Windows 10</label><label><input type="radio" name="q3" value="2"> Windows 11</label><p class="retour"></p></fieldset>
+<fieldset data-bonne="1"><legend>5. Avant un achat d’occasion, il faut…</legend><label><input type="radio" name="q4" value="0"> payer sans regarder</label><label><input type="radio" name="q4" value="1"> tester l’appareil</label><label><input type="radio" name="q4" value="2"> jeter le chargeur</label><p class="retour"></p></fieldset>
+<button type="submit" class="btn btn-action">Corriger</button> <button type="reset" class="btn btn-action">Recommencer</button>
+<p class="score" aria-live="polite"></p>
+</form>
+<script src="quiz.js"></script>
+</main>
+
+<!-- Pied de page identique partout -->
+<footer>
+<div class="pied">
+<div><h3>SpaceTech</h3><p>Apprendre.<br>Créer.<br>Avoir votre monde numérique.</p></div>
+<div><h3>Le site</h3><a href="index.html">Accueil</a><a href="apropos.html">À propos</a><a href="philosophie.html">Notre philosophie</a><a href="services.html">Services</a><a href="commander.html">Commander</a><a href="realisations.html">Réalisations</a><a href="faq.html">Questions fréquentes</a><a href="contact.html">Contact</a></div>
+<div><h3>Apprendre</h3><a href="ordinateur.html">L’ordinateur</a><a href="internet.html">Internet</a><a href="informatique.html">L’informatique</a><a href="choisir-portable.html">Choisir son portable</a><a href="intelligence-artificielle.html">L’IA</a></div>
+<!-- LIENS DU PIED DE PAGE : mêmes liens que la page Contact -->
+<div><h3>Restons en lien</h3><a href="formulaire.html">WhatsApp</a><a href="https://chat.whatsapp.com/LAC0tRCkImZJ2e19POjC6B?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Communauté</a><a href="https://www.facebook.com/profile.php?id=61597650555235&amp;mibextid=ZbWKwL" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@SpaceTech-m9x" target="_blank" rel="noopener">YouTube</a><a href="https://tiktok.com/@spacetech233" target="_blank" rel="noopener">TikTok</a><a href="formulaire.html">E-mail</a><a href="tel:+243848807740">+243 848 807 740</a></div>
+</div>
+<p class="bas">© 2026 SpaceTech · Rendez votre quotidien numérique · <a href="#">Retour en haut ↑</a></p>
+</footer>
+<script src="menu.js"></script>
+</body>
+</html>

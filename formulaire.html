@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Réglages : accents, écran mobile, titre, style -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ma commande - SpaceTech</title>
+<!-- Description (moteurs de recherche) et icône d’onglet -->
+<meta name="description" content="Formulaire de commande SpaceTech.">
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- En-tête gris, reste visible en haut -->
+<header class="entete">
+<a href="index.html" class="logo"><img src="poster_2026-12-23-050136.png" alt="SpaceTech"></a>
+
+<!-- Bouton visible sur téléphone -->
+<button class="burger" type="button" aria-expanded="false">☰ Menu</button>
+<!-- Menu principal ; "actif" = page ouverte -->
+<nav class="menu"><a href="index.html">Accueil</a><a href="apropos.html">À propos</a><a href="apprendre.html">Apprendre</a><a href="services.html">Services</a><a href="realisations.html">Réalisations</a><a href="contact.html">Contact</a></nav>
+</header>
+
+<!-- Contenu propre à cette page -->
+<main>
+<h1>Ma commande</h1>
+<p>Les champs marqués * sont obligatoires. Vous relirez votre message avant de l’envoyer.</p>
+<noscript><p>Activez JavaScript, ou écrivez au +243 848 807 740.</p></noscript>
+<!-- Formulaire : l’attribut name devient le titre dans le message reçu -->
+<form id="commande" class="carte">
+<label>Nom complet *<input name="Nom" required autocomplete="name"></label>
+<label>Numéro WhatsApp *<input name="Téléphone" type="tel" required></label>
+<label>E-mail<input name="E-mail" type="email"></label>
+<label>Ville et pays *<input name="Lieu" required></label>
+<label>Votre activité *<input name="Activité" required placeholder="Ex. : vendeur au marché"></label>
+<label>Service souhaité *<select name="Service" required><option value="">Choisir…</option><option>Site vitrine</option><option>Vente en ligne</option><option>Formation</option><option>Affiche ou contenu numérique</option><option>Autre</option></select></label>
+<label>Votre besoin en détail *<textarea name="Besoin" rows="5" required minlength="20" placeholder="Quel problème voulez-vous résoudre ?"></textarea></label>
+<fieldset><legend>Fonctions voulues</legend><label><input type="checkbox" name="Fonctions" value="Présenter mes produits"> Présenter mes produits</label><label><input type="checkbox" name="Fonctions" value="Recevoir des commandes"> Recevoir des commandes</label><label><input type="checkbox" name="Fonctions" value="Photos et vidéos"> Photos et vidéos</label><label><input type="checkbox" name="Fonctions" value="Bouton WhatsApp sur mon site"> Bouton WhatsApp sur mon site</label><label><input type="checkbox" name="Fonctions" value="Je ne sais pas encore"> Je ne sais pas encore</label></fieldset>
+<label>Avez-vous un logo et des photos ?<select name="Logo et photos" ><option value="">Choisir…</option><option>Oui</option><option>En partie</option><option>Non</option></select></label>
+<label>Budget prévu (USD)<select name="Budget"><option value="">Choisir…</option><option>20 $ au moins</option><option>40 $ au moins</option><option>60 $ au moins</option><option>80 $ au moins</option><option>100 $ ou plus</option></select></label>
+<label>Délai souhaité<select name="Délai"><option value="">Choisir…</option><option>1 mois</option><option>2 mois</option><option>3 mois</option><option>4 mois</option><option>5 mois</option><option>6 mois</option><option>À discuter</option></select></label>
+<label>Meilleur moment pour vous joindre<select name="Disponibilité"><option value="">Choisir…</option><option>Matin : 7 h</option><option>Matin : 8 h</option><option>Matin : 9 h</option><option>Matin : 10 h</option><option>Midi : 12 h</option><option>Après-midi : 15 h</option><option>Soir : 18 h</option><option>Soir : 19 h</option><option>Soir : 20 h</option></select></label>
+<!-- Note de confidentialité -->
+<p class="note">🔒 Vos informations servent uniquement à répondre à votre demande. Le site ne les enregistre pas : elles partent seulement quand vous envoyez le message par WhatsApp ou e-mail. Vous pouvez nous demander de les supprimer.</p>
+<button type="submit" class="btn btn-whatsapp">Envoyer par WhatsApp</button>
+<button type="button" id="mail" class="btn btn-action">Envoyer par e-mail</button>
+<button type="button" id="copier" class="btn btn-action">Copier le message</button>
+<p id="etat" aria-live="polite"></p>
+</form>
+<script src="formulaire.js"></script>
+</main>
+
+<!-- Pied de page identique partout -->
+<footer>
+<div class="pied">
+<div><h3>SpaceTech</h3><p>Apprendre.<br>Créer.<br>Avoir votre monde numérique.</p></div>
+<div><h3>Le site</h3><a href="index.html">Accueil</a><a href="apropos.html">À propos</a><a href="philosophie.html">Notre philosophie</a><a href="services.html">Services</a><a href="commander.html">Commander</a><a href="realisations.html">Réalisations</a><a href="faq.html">Questions fréquentes</a><a href="contact.html">Contact</a></div>
+<div><h3>Apprendre</h3><a href="ordinateur.html">L’ordinateur</a><a href="internet.html">Internet</a><a href="informatique.html">L’informatique</a><a href="choisir-portable.html">Choisir son portable</a><a href="intelligence-artificielle.html">L’IA</a></div>
+<!-- LIENS DU PIED DE PAGE : mêmes liens que la page Contact -->
+<div><h3>Restons en lien</h3><a href="formulaire.html">WhatsApp</a><a href="https://chat.whatsapp.com/LAC0tRCkImZJ2e19POjC6B?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Communauté</a><a href="https://www.facebook.com/profile.php?id=61597650555235&amp;mibextid=ZbWKwL" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@SpaceTech-m9x" target="_blank" rel="noopener">YouTube</a><a href="https://tiktok.com/@spacetech233" target="_blank" rel="noopener">TikTok</a><a href="formulaire.html">E-mail</a><a href="tel:+243848807740">+243 848 807 740</a></div>
+</div>
+<p class="bas">© 2026 SpaceTech · Rendez votre quotidien numérique · <a href="#">Retour en haut ↑</a></p>
+</footer>
+<script src="menu.js"></script>
+</body>
+</html>

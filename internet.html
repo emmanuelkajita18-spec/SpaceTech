@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Réglages : accents, écran mobile, titre, style -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leçon 2 : Internet - SpaceTech</title>
+<!-- Description (moteurs de recherche) et icône d’onglet -->
+<meta name="description" content="Leçon pour débutants : Internet.">
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- En-tête gris, reste visible en haut -->
+<header class="entete">
+<a href="index.html" class="logo"><img src="poster_2026-12-23-050136.png" alt="SpaceTech"></a>
+
+<!-- Bouton visible sur téléphone -->
+<button class="burger" type="button" aria-expanded="false">☰ Menu</button>
+<!-- Menu principal ; "actif" = page ouverte -->
+<nav class="menu"><a href="index.html">Accueil</a><a href="apropos.html">À propos</a><a href="apprendre.html">Apprendre</a><a href="services.html">Services</a><a href="realisations.html">Réalisations</a><a href="contact.html">Contact</a></nav>
+</header>
+
+<!-- Contenu propre à cette page -->
+<main>
+
+<!-- Titre principal -->
+<h1>Leçon 2 : Internet</h1>
+<img src="regard.jpg" class="photo" alt="Œil fait de chiffres">
+<img src="silhouette.jpg" class="photo" alt="Silhouette derrière du code">
+
+<!-- Image adaptée à la largeur de l’écran -->
+<img src="antennes.jpg" class="photo" alt="Antennes reliées dans les montagnes">
+<!-- Image adaptée à la largeur de l’écran -->
+<img src="ville.jpg" class="photo" alt="Ville connectée"><p>Internet est un grand réseau qui relie des appareils entre eux. Le web, ce sont les sites que l’on visite grâce à Internet.</p>
+
+<!-- Encadré de texte -->
+<section class="carte"><h2>Se protéger</h2><p>Utilisez des mots de passe différents, ne communiquez jamais un code reçu par SMS et méfiez-vous des gains trop beaux.</p>
+</section>
+
+<!-- Boutons jaunes pour naviguer -->
+<nav class="suite"><a class="btn btn-action" href="ordinateur.html">Leçon précédente</a><a class="btn btn-action" href="apprendre.html">Toutes les leçons</a></nav>
+
+<!-- Boutons jaunes pour naviguer -->
+<nav class="suite"><a class="btn btn-action" href="informatique.html">Leçon suivante</a></nav>
+
+<!-- Tableau récapitulatif -->
+<table><tr><th>Notion</th><th>Rôle</th></tr><tr><td>Fournisseur d’accès</td><td>Vous relie à Internet.</td></tr><tr><td>Navigateur</td><td>Affiche les sites.</td></tr><tr><td>Serveur</td><td>Garde les sites.</td></tr><tr><td>DNS</td><td>Trouve l’adresse d’un site.</td></tr></table>
+
+<!-- Encadré de texte -->
+<section class="carte philo"><h2>Relier n’est pas rencontrer</h2><p>Internet relie des appareils. Il nous reste à relier des personnes, avec respect et vérité.</p></section>
+<p class="centre"><a class="btn btn-action" href="pdf/SpaceTech_Internet.pdf" target="_blank" rel="noopener">📄 Ouvrir le cours complet (PDF)</a></p>
+<!-- Quiz : data-bonne = numéro de la bonne réponse (0, 1 ou 2) -->
+<form class="quiz carte">
+<h2>Teste tes connaissances</h2>
+<fieldset data-bonne="1"><legend>1. Internet et le Web, est-ce pareil ?</legend><label><input type="radio" name="q0" value="0"> Oui</label><label><input type="radio" name="q0" value="1"> Non, le Web est un service d’Internet</label><label><input type="radio" name="q0" value="2"> Non, Internet est un site</label><p class="retour"></p></fieldset>
+<fieldset data-bonne="0"><legend>2. Les petits morceaux de données sont des…</legend><label><input type="radio" name="q1" value="0"> paquets</label><label><input type="radio" name="q1" value="1"> dossiers</label><label><input type="radio" name="q1" value="2"> câbles</label><p class="retour"></p></fieldset>
+<fieldset data-bonne="2"><legend>3. À quoi sert le DNS ?</legend><label><input type="radio" name="q2" value="0"> À charger la batterie</label><label><input type="radio" name="q2" value="1"> À écrire des e-mails</label><label><input type="radio" name="q2" value="2"> À trouver l’adresse IP d’un site</label><p class="retour"></p></fieldset>
+<fieldset data-bonne="1"><legend>4. Quel logiciel affiche les sites ?</legend><label><input type="radio" name="q3" value="0"> La calculatrice</label><label><input type="radio" name="q3" value="1"> Le navigateur</label><label><input type="radio" name="q3" value="2"> L’antivirus</label><p class="retour"></p></fieldset>
+<fieldset data-bonne="0"><legend>5. On vous demande un code reçu par SMS :</legend><label><input type="radio" name="q4" value="0"> je ne le donne jamais</label><label><input type="radio" name="q4" value="1"> je le donne vite</label><label><input type="radio" name="q4" value="2"> je le publie</label><p class="retour"></p></fieldset>
+<button type="submit" class="btn btn-action">Corriger</button> <button type="reset" class="btn btn-action">Recommencer</button>
+<p class="score" aria-live="polite"></p>
+</form>
+<script src="quiz.js"></script>
+</main>
+
+<!-- Pied de page identique partout -->
+<footer>
+<div class="pied">
+<div><h3>SpaceTech</h3><p>Apprendre.<br>Créer.<br>Avoir votre monde numérique.</p></div>
+<div><h3>Le site</h3><a href="index.html">Accueil</a><a href="apropos.html">À propos</a><a href="philosophie.html">Notre philosophie</a><a href="services.html">Services</a><a href="commander.html">Commander</a><a href="realisations.html">Réalisations</a><a href="faq.html">Questions fréquentes</a><a href="contact.html">Contact</a></div>
+<div><h3>Apprendre</h3><a href="ordinateur.html">L’ordinateur</a><a href="internet.html">Internet</a><a href="informatique.html">L’informatique</a><a href="choisir-portable.html">Choisir son portable</a><a href="intelligence-artificielle.html">L’IA</a></div>
+<!-- LIENS DU PIED DE PAGE : mêmes liens que la page Contact -->
+<div><h3>Restons en lien</h3><a href="formulaire.html">WhatsApp</a><a href="https://chat.whatsapp.com/LAC0tRCkImZJ2e19POjC6B?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Communauté</a><a href="https://www.facebook.com/profile.php?id=61597650555235&amp;mibextid=ZbWKwL" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@SpaceTech-m9x" target="_blank" rel="noopener">YouTube</a><a href="https://tiktok.com/@spacetech233" target="_blank" rel="noopener">TikTok</a><a href="formulaire.html">E-mail</a><a href="tel:+243848807740">+243 848 807 740</a></div>
+</div>
+<p class="bas">© 2026 SpaceTech · Rendez votre quotidien numérique · <a href="#">Retour en haut ↑</a></p>
+</footer>
+<script src="menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<!-- Réglages : accents, écran mobile, titre, style -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leçon 5 : l’intelligence artificielle - SpaceTech</title>
+<!-- Description (moteurs de recherche) et icône d’onglet -->
+<meta name="description" content="Comprendre l’intelligence artificielle.">
+<link rel="icon" type="image/png" href="icone.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- En-tête gris, reste visible en haut -->
+<header class="entete">
+<a href="index.html" class="logo"><img src="poster_2026-12-23-050136.png" alt="SpaceTech"></a>
+
+<!-- Bouton visible sur téléphone -->
+<button class="burger" type="button" aria-expanded="false">☰ Menu</button>
+<!-- Menu principal ; "actif" = page ouverte -->
+<nav class="menu"><a href="index.html">Accueil</a><a href="apropos.html">À propos</a><a href="apprendre.html">Apprendre</a><a href="services.html">Services</a><a href="realisations.html">Réalisations</a><a href="contact.html">Contact</a></nav>
+</header>
+
+<!-- Contenu propre à cette page -->
+<main>
+
+<!-- Titre principal -->
+<h1>Leçon 5 : l’intelligence artificielle</h1>
+<img src="prudence.jpg" class="photo" alt="Illustration d’une IA menaçante : garder son esprit critique">
+
+<!-- Image adaptée à la largeur de l’écran -->
+<img src="cerveau.jpg" class="photo" alt="Cerveau mi-humain, mi-circuit"><p>L’intelligence artificielle (IA) désigne des programmes capables d’accomplir des tâches comme reconnaître une image, traduire ou rédiger un texte. Beaucoup apprennent à partir de très nombreux exemples.</p>
+
+<!-- Tableau récapitulatif -->
+<table><tr><th>Elle peut aider à</th><th>Restez prudent car</th></tr><tr><td>Expliquer une notion</td><td>Elle peut se tromper avec assurance.</td></tr><tr><td>Traduire, corriger</td><td>Le sens peut changer : relisez.</td></tr><tr><td>Créer des images</td><td>Elles peuvent tromper le public.</td></tr></table>
+
+<!-- Encadré de texte -->
+<section class="carte"><h2>Et l’humain ?</h2>
+<!-- Image adaptée à la largeur de l’écran -->
+<img src="sphere.jpg" class="photo" alt="Main robotique tenant une sphère de données"><p>Une machine peut produire une réponse, mais la responsabilité de la croire et de l’utiliser reste la nôtre. Ne lui confiez ni mot de passe ni information privée.</p></section>
+
+<!-- Boutons jaunes pour naviguer -->
+<nav class="suite"><a class="btn btn-action" href="choisir-portable.html">Leçon précédente</a><a class="btn btn-action" href="apprendre.html">Toutes les leçons</a><a class="btn btn-action" href="philosophie.html">Réfléchir avec la philosophie</a></nav>
+
+<!-- Encadré de texte -->
+<section class="carte philo"><h2>Qui pense ?</h2><p>L’IA propose ; la personne réfléchit, vérifie et décide.</p></section>
+<p class="centre"><a class="btn btn-action" href="pdf/SpaceTech_Intelligence_artificielle.pdf" target="_blank" rel="noopener">📄 Ouvrir le cours complet (PDF)</a></p>
+<!-- Quiz : data-bonne = numéro de la bonne réponse (0, 1 ou 2) -->
+<form class="quiz carte">
+<h2>Teste tes connaissances</h2>
+<fieldset data-bonne="0"><legend>1. Que signifie IA ?</legend><label><input type="radio" name="q0" value="0"> Intelligence artificielle</label><label><input type="radio" name="q0" value="1"> Internet automatique</label><label><input type="radio" name="q0" value="2"> Image animée</label><p class="retour"></p></fieldset>
+<fieldset data-bonne="1"><legend>2. À partir de quoi une IA apprend-elle ?</legend><label><input type="radio" name="q1" value="0"> De la batterie</label><label><input type="radio" name="q1" value="1"> De nombreux exemples</label><label><input type="radio" name="q1" value="2"> Du clavier</label><p class="retour"></p></fieldset>
+<fieldset data-bonne="2"><legend>3. Une réponse inventée par l’IA est une…</legend><label><input type="radio" name="q2" value="0"> mise à jour</label><label><input type="radio" name="q2" value="1"> sauvegarde</label><label><input type="radio" name="q2" value="2"> hallucination</label><p class="retour"></p></fieldset>
+<fieldset data-bonne="1"><legend>4. Peut-on lui donner son mot de passe ?</legend><label><input type="radio" name="q3" value="0"> Oui</label><label><input type="radio" name="q3" value="1"> Non</label><label><input type="radio" name="q3" value="2"> Seulement la nuit</label><p class="retour"></p></fieldset>
+<fieldset data-bonne="0"><legend>5. Qui doit vérifier et décider ?</legend><label><input type="radio" name="q4" value="0"> La personne</label><label><input type="radio" name="q4" value="1"> L’IA seule</label><label><input type="radio" name="q4" value="2"> Personne</label><p class="retour"></p></fieldset>
+<button type="submit" class="btn btn-action">Corriger</button> <button type="reset" class="btn btn-action">Recommencer</button>
+<p class="score" aria-live="polite"></p>
+</form>
+<script src="quiz.js"></script>
+</main>
+
+<!-- Pied de page identique partout -->
+<footer>
+<div class="pied">
+<div><h3>SpaceTech</h3><p>Apprendre.<br>Créer.<br>Avoir votre monde numérique.</p></div>
+<div><h3>Le site</h3><a href="index.html">Accueil</a><a href="apropos.html">À propos</a><a href="philosophie.html">Notre philosophie</a><a href="services.html">Services</a><a href="commander.html">Commander</a><a href="realisations.html">Réalisations</a><a href="faq.html">Questions fréquentes</a><a href="contact.html">Contact</a></div>
+<div><h3>Apprendre</h3><a href="ordinateur.html">L’ordinateur</a><a href="internet.html">Internet</a><a href="informatique.html">L’informatique</a><a href="choisir-portable.html">Choisir son portable</a><a href="intelligence-artificielle.html">L’IA</a></div>
+<!-- LIENS DU PIED DE PAGE : mêmes liens que la page Contact -->
+<div><h3>Restons en lien</h3><a href="formulaire.html">WhatsApp</a><a href="https://chat.whatsapp.com/LAC0tRCkImZJ2e19POjC6B?s=cl&amp;p=a&amp;iam=2" target="_blank" rel="noopener">Communauté</a><a href="https://www.facebook.com/profile.php?id=61597650555235&amp;mibextid=ZbWKwL" target="_blank" rel="noopener">Facebook</a><a href="https://www.youtube.com/@SpaceTech-m9x" target="_blank" rel="noopener">YouTube</a><a href="https://tiktok.com/@spacetech233" target="_blank" rel="noopener">TikTok</a><a href="formulaire.html">E-mail</a><a href="tel:+243848807740">+243 848 807 740</a></div>
+</div>
+<p class="bas">© 2026 SpaceTech · Rendez votre quotidien numérique · <a href="#">Retour en haut ↑</a></p>
+</footer>
+<script src="menu.js"></script>
+</body>
+</html>
